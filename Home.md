@@ -1,0 +1,1 @@
+Here is the [slack channel](https://diagram2018codesprint.slack.com/messages/CB42Z0V6F) for this repo
